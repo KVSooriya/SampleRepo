@@ -6,7 +6,7 @@ Three methods :
 
 i. From scratch 
 ------------------> 
-By executing the "git init" command in an empty folder which will become the root directory of our repository. Added new line
+By executing the "git init" command in an empty folder which will become the root directory of our repository. Edited new line
 
 ii. From an existing project 
 --------------------------------> 
