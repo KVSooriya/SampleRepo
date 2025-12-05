@@ -7,7 +7,6 @@ Three methods :
 i. From scratch 
 ------------------> 
 By executing the "git init" command in an empty folder which will become the root directory of our repository. 
-This will create a blank repository which later we can add new artifacts to. 
 
 ii. From an existing project 
 --------------------------------> 
